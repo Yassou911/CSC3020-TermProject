@@ -61,7 +61,9 @@ Milestone 3 explores the integration of AI-assisted coding tools (GitHub Copilot
 ## Final Prototype & Documentation
 
 - [Prototype source (index.html)](./index.html) — run with the setup steps above.
-- [Confluence project documentation](https://yassou39.atlassian.net/wiki/spaces/OOP/pages/65726/CSC3020+Term+Project+Milestone)
+- [Final Confluence documentation and reflection](https://yassou39.atlassian.net/wiki/spaces/OOP/pages/22085633/Final+Prototype+Documentation)
+- [Previous milestone documentation](https://yassou39.atlassian.net/wiki/spaces/OOP/pages/65726/CSC3020+Term+Project+Milestone)
+- [Jira project board](https://yassou39.atlassian.net/jira/software/projects/CT/boards/2)
 - [Confluence project space](https://yassou39.atlassian.net/wiki/spaces/OOP)
 - [Final milestone documentation draft](./docs/final-milestone.md)
 - [Video walkthrough outline](./docs/walkthrough.md)
@@ -69,4 +71,4 @@ Milestone 3 explores the integration of AI-assisted coding tools (GitHub Copilot
 
 The final prototype supports four selectable cities, temperature unit switching, a five-day forecast, offline demo mode, and optional live data from [Open-Meteo](https://open-meteo.com/). Forecast notices are illustrative, not official warnings. Enable GitHub Pages from the main branch root to publish the prototype, and add the published video link once recorded.
 
-**Validation:** The local HTTP smoke test and JavaScript interaction tests passed (live response mocked). Confirm the actual live API, Docker build, GitHub Pages deployment and CI run in the target environment before submission.
+**Validation:** The local HTTP smoke test and JavaScript interaction tests passed (live response mocked). [Dashboard CI successfully ran both tests and built the Docker image](https://github.com/Yassou911/CSC3020-TermProject/actions/runs/50201181291). Confirm the actual live API and GitHub Pages deployment before submission.

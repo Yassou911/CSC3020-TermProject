@@ -60,6 +60,7 @@ Milestone 3 explores the integration of AI-assisted coding tools (GitHub Copilot
 
 ## Final Prototype & Documentation
 
+- [Published Weather Dashboard](https://yassou911.github.io/CSC3020-TermProject/) — open the interactive prototype.
 - [Prototype source (index.html)](./index.html) — run with the setup steps above.
 - [Final Confluence documentation and reflection](https://yassou39.atlassian.net/wiki/spaces/OOP/pages/22085633/Final+Prototype+Documentation)
 - [Previous milestone documentation](https://yassou39.atlassian.net/wiki/spaces/OOP/pages/65726/CSC3020+Term+Project+Milestone)
@@ -69,6 +70,6 @@ Milestone 3 explores the integration of AI-assisted coding tools (GitHub Copilot
 - [Video walkthrough outline](./docs/walkthrough.md)
 - [GitHub Actions](https://github.com/Yassou911/CSC3020-TermProject/actions)
 
-The final prototype supports four selectable cities, temperature unit switching, a five-day forecast, offline demo mode, and optional live data from [Open-Meteo](https://open-meteo.com/). Forecast notices are illustrative, not official warnings. Enable GitHub Pages from the main branch root to publish the prototype, and add the published video link once recorded.
+The final prototype supports four selectable cities, temperature unit switching, a five-day forecast, offline demo mode, and optional live data from [Open-Meteo](https://open-meteo.com/). Forecast notices are illustrative, not official warnings. The prototype is published through GitHub Pages from the main branch root. Add the video link once recorded.
 
-**Validation:** The local HTTP smoke test and JavaScript interaction tests passed (live response mocked). [Dashboard CI successfully ran both tests and built the Docker image](https://github.com/Yassou911/CSC3020-TermProject/actions/runs/50201181291). Confirm the actual live API and GitHub Pages deployment before submission.
+**Validation:** The local HTTP smoke test and JavaScript interaction tests passed (live response mocked). [Dashboard CI successfully ran both tests and built the Docker image](https://github.com/Yassou911/CSC3020-TermProject/actions/runs/50201181291). The published dashboard has been demonstrated in Demo mode. Live API mode still needs verification.

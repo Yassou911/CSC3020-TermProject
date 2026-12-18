@@ -10,7 +10,33 @@ The Weather Dashboard is a web application designed to provide users with real-t
 * **Institution:** Madonna University
 
 ## Setup Instructions
-*(Placeholder section - will be updated in future milestones)*
+### Run locally
+
+From the repository root:
+
+```bash
+python docker/app.py
+```
+
+Open http://localhost:8000. Demo mode uses fictional data; Live mode requests Open-Meteo forecasts. If the request fails, the application displays a labeled demo fallback.
+
+### Run with Docker
+
+```bash
+docker build -f docker/Dockerfile -t weather-dashboard .
+docker run --rm -p 8000:8000 weather-dashboard
+```
+
+Open http://localhost:8000.
+
+### Run tests
+
+```bash
+python tests/smoke.py
+node tests/dashboard.test.js
+```
+
+GitHub Actions is configured to run these tests and build the Docker image.
 
 ## Confluence:
 https://yassou39.atlassian.net/wiki/spaces/OOP/pages/65726/CSC3020+Term+Project+Milestone
@@ -30,3 +56,17 @@ Milestone 3 explores the integration of AI-assisted coding tools (GitHub Copilot
 
 - **Confluence Reflection Page:** [View Milestone 3 Confluence Documentation](https://yassou39.atlassian.net/wiki/spaces/OOP/pages/15826945/Milestone+3+AI-Assisted+Tools+and+Ethics)
 - **GitHub Repository:** https://github.com/Yassou911/CSC3020-TermProject.git
+
+
+## Final Prototype & Documentation
+
+- [Prototype source (index.html)](./index.html) — run with the setup steps above.
+- [Confluence project documentation](https://yassou39.atlassian.net/wiki/spaces/OOP/pages/65726/CSC3020+Term+Project+Milestone)
+- [Confluence project space](https://yassou39.atlassian.net/wiki/spaces/OOP)
+- [Final milestone documentation draft](./docs/final-milestone.md)
+- [Video walkthrough outline](./docs/walkthrough.md)
+- [GitHub Actions](https://github.com/Yassou911/CSC3020-TermProject/actions)
+
+The final prototype supports four selectable cities, temperature unit switching, a five-day forecast, offline demo mode, and optional live data from [Open-Meteo](https://open-meteo.com/). Forecast notices are illustrative, not official warnings. Enable GitHub Pages from the main branch root to publish the prototype, and add the published video link once recorded.
+
+**Validation:** The local HTTP smoke test and JavaScript interaction tests passed (live response mocked). Confirm the actual live API, Docker build, GitHub Pages deployment and CI run in the target environment before submission.

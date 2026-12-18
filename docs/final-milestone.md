@@ -1,7 +1,5 @@
 # Final milestone — Weather Dashboard
 
-Use these sections as the five Confluence pages and final reflection. Confirm all links and add actual screenshots from your deployment before submission.
-
 ## Project Summary
 
 The Weather Dashboard is a responsive web prototype that gives users an accessible overview of weather in a selected city. Its intended audience is students, commuters, and anyone who wants to check conditions without navigating a complicated website. The prototype provides current temperature, apparent temperature, humidity, wind speed, a five-day forecast, Fahrenheit/Celsius switching, and a simple forecast advisory. It supports an offline demonstration with fictional data, plus an optional live forecast through Open-Meteo. Its outcome is a working proof of concept, not an official severe-weather warning system.
